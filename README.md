@@ -5,8 +5,8 @@
 **Teacher:** Vishal Kumar  
 
 ## Group Members
-* **Student 1:** [Muhammad Furqan] ([csd241068])
-* **Student 2:** [Shahzeb Ahmed] ([csd241011])
+* **Student 1:** Muhammad Furqan (csd241068)
+* **Student 2:** Shahzeb Ahmed (csd241011)
 
 ## Setup and Commands
 
