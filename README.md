@@ -1,4 +1,12 @@
-# PAI Assignment 1 - Student Marks Analysis
+# Assignment 01: Student Marks Analysis with a Virtual Environment and NumPy
+
+**Course:** Programming for Artificial Intelligence (Semester-V, BS-CS)  
+**Department:** Department of Computer Science - DCK Campus, DHA Suffa University  
+**Teacher:** Vishal Kumar  
+
+## Group Members
+* **Student 1:** [Muhammad Furqan] ([csd241068])
+* **Student 2:** [Shahzeb Ahmed] ([csd241011])
 
 ## Setup and Commands
 
@@ -11,6 +19,5 @@ uv venv
 uv pip install numpy pandas matplotlib
 uv pip freeze > requirements.txt
 
-Why we use Virtual Enviroment?
 
-The virtual environment keeps all the dependencies of a project in a folder. This means that all the packages and their versions are isolated from the rest of the Python projects and the rest of the system. This ensures that the project will work for everyone the same way it works for you. To achieve this, the file requirements.txt is
+
